@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Formulario Registro Odin - Flexbox</title>
+  <link href="https://fonts.cdnfonts.com/css/norse" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <aside class="sidebar">
+      <div class="sidebar-overlay"></div>
+      <div class="sidebar-content">
+        <img src="https://cdn.statically.io/gh/TheOdinProject/curriculum/5f37d43908ef92499e95a9b90fc3cc291a95014c/html_css/project-sign-up-form/odin-lined.png" alt="Logotipo Odin" />
+        ODIN
+      </div>
+      <div class="photo-credit">Photo by Halie West on Unsplash</div>
+    </aside>
+
+    <main class="form-section">
+      <p class="intro">
+        This is not a real online service! You know you need something like this in your life to help you realize your deepest dreams.<br />
+        <strong>Sign up <em>now</em></strong> to get started.<br /><br />
+        You <em>know</em> you want to.
+      </p>
+
+      <h2>Let's do this!</h2>
+
+      <form novalidate>
+        <div class="row">
+          <div class="input-group">
+            <label for="firstName">First Name</label>
+            <input type="text" id="firstName" name="firstName" placeholder="Thor" required />
+          </div>
+          <div class="input-group">
+            <label for="lastName">Last Name</label>
+            <input type="text" id="lastName" name="lastName" placeholder="Odinson" required />
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="input-group full-width">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="" required />
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="input-group full-width">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="" />
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="input-group">
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" placeholder="" required pattern=".{8,}" title="Password must be at least 8 characters" />
+          </div>
+          <div class="input-group">
+            <label for="confirmPassword">Confirm Password</label>
+            <input type="password" id="confirmPassword" name="confirmPassword" placeholder="" required pattern=".{8,}" title="Password must be at least 8 characters" />
+          </div>
+        </div>
+
+        <button type="submit">Create Account</button>
+      </form>
+
+      <p class="login-link">Already have an account? <a href="#">Log in</a></p>
+    </main>
+  </div>
+
+</body>
+</html>

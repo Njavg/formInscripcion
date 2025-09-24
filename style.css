@@ -1,0 +1,175 @@
+* {
+  box-sizing: border-box;
+  margin: 0; padding: 0;
+}
+body, html {
+  height: 100%;
+  font-family: Arial, sans-serif;
+  background: #fff;
+}
+
+/* Contenedor principal usando flexbox */
+.container {
+  display: flex;
+  height: 100vh;
+  max-width: 1200px;
+  margin: 0 auto;
+  box-shadow: 0 0 14px rgb(0 0 0 / 0.1);
+}
+
+/* Barra lateral */
+.sidebar {
+  position: relative;
+  flex: 0 0 350px; /* ancho fijo */
+  background: url("https://unsplash.com/photos/25xggax4bSA/download?force=true&w=1920") no-repeat center/cover;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.sidebar-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.836);
+  z-index: 1;
+  margin-top: 250px;
+  margin-bottom: 250px;
+
+}
+
+.sidebar-content {
+  position: relative;
+  z-index: 2;
+  text-align: center; /* Cambié de center a left para línea */
+  font-family: 'Norse', sans-serif;
+  font-size: 4.5rem;
+  display: flex;         /* Flex fila */
+  flex-direction: row;   /* Horizontal */
+  align-items: center; /* Alinea texto y logo en la misma línea base */
+  gap: 1rem;             /* Separación entre logo y texto */
+
+
+}
+
+.sidebar-content img {
+  width: 100px;
+  margin-bottom: 1rem;
+}
+
+.photo-credit {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  font-size: 0.7rem;
+  color: #ccc;
+  z-index: 2;
+}
+
+/* Sección formulario */
+.form-section {
+  flex: 1;
+  padding: 3rem 4rem;
+  overflow-y: auto;
+}
+
+.intro {
+  font-weight: bold;
+  margin-bottom: 2rem;
+}
+
+h2 {
+  margin-bottom: 1rem;
+}
+
+form {
+  max-width: 720px;
+}
+
+/* Filas con flex para inputs */
+.row {
+  display: flex;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 200px;
+}
+
+.input-group.full-width {
+  flex: 1 1 100%;
+}
+
+label {
+  font-size: 0.8rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-bottom: 0.4rem;
+  color: #333;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="tel"] {
+  padding: 0.5rem;
+  border: 1px solid #E5E7EB;
+  border-radius: 4px;
+  font-size: 1rem;
+  outline-offset: 2px;
+}
+
+/* Borde rojo inputs inválidos en contraseña */
+input[type="password"]:invalid {
+  border-color: #B91C1C;
+}
+
+/* Borde azul y sombra en input enfocado */
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus,
+input[type="tel"]:focus {
+  border-color: #2563EB;
+  box-shadow: 0 0 4px #93C5FD;
+}
+
+/* Botón amplio */
+button {
+  width: 100%;
+  background-color: #596D48;
+  color: white;
+  font-weight: bold;
+  border: none;
+  padding: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+  margin-top: 1rem;
+}
+
+button:hover {
+  background-color: #485b36;
+}
+
+.login-link {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.login-link a {
+  color: #596D48;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.login-link a:hover {
+  text-decoration: underline;
+}
